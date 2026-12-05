@@ -1,302 +1,74 @@
-:root {
-    --primary-color: #164B60;
-    --secondary-color: #F5E6CC;
-    --accent1-color: #1B6B6F;
-    --accent2-color: #D99B45;
+/* W06 HOME PAGE STYLES */
 
-    --heading-font: Georgia, "Times New Roman", serif;
-    --body-font: Arial, Helvetica, sans-serif;
-}
-
-/* CSS Box Model Reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* General Page Styles */
-body {
-    font-family: var(--body-font);
-    color: var(--accent1-color);
-    background-color: #F8F8F8;
-    line-height: 1.6;
-}
-
-/* Page Layout */
-header,
-main,
-footer {
-    width: 840px;
-    max-width: 100%;
-    margin: 0 auto;
-}
-
-/* Heading Styles */
-h1,
-h2 {
-    font-family: var(--heading-font);
-    color: var(--primary-color);
-}
-
-/* Spacing Styles */
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
-/* Header Styling */
-header {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    align-items: center;
-    padding: 16px;
+/* Home Page Call to Action */
+.home-cta {
+    text-align: center;
     background-color: var(--secondary-color);
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 8px;
 }
 
-header img {
-    width: 150px;
-    height: auto;
+.home-cta h2 {
+    margin-bottom: 12px;
 }
 
-/* Navigation Styling */
-header nav {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+.home-cta p {
+    margin: 12px 0;
+}
+
+.home-cta a {
+    display: inline-block;
     background-color: var(--primary-color);
-    margin: 0;
-    padding: 16px;
-}
-
-header nav a {
     color: #fff;
+    padding: 12px 24px;
     text-decoration: none;
     font-weight: bold;
-    padding: 8px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
 
-/* Navigation Hover Effect */
-header nav a:hover {
-    color: var(--accent2-color);
-    text-decoration: underline;
+.home-cta a:hover,
+.trips-cta a:hover {
+    background-color: var(--accent1-color);
 }
 
-/* Hero Section */
-.hero {
-    position: relative;
+.home-cta a:focus-visible,
+.trips-cta a:focus-visible {
+    outline: 3px solid var(--accent2-color);
+    outline-offset: 3px;
 }
 
-/* Hero Image */
-.hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-/* Hero Heading */
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.85;
-    background-color: var(--primary-color);
-    color: #fff;
-}
-
-/* Hero Article */
-.hero article {
-    position: absolute;
-    top: 220px;
-    left: 20px;
-    right: 20px;
+/* Newsletter */
+.newsletter {
     background-color: var(--secondary-color);
-    color: var(--primary-color);
-    opacity: 0.9;
-    padding: 16px;
-}
-
-/* Hero Article Image */
-.hero article img {
-    float: right;
-    width: 125px;
-    height: auto;
-    margin: 0 0 12px 16px;
-}
-
-/* General Section Styling */
-section {
-    margin: 24px 0;
-    padding: 16px;
-}
-
-section h2 {
-    text-align: center;
-    margin-bottom: 16px;
-}
-
-/* History Section Layout */
-.history {
-    display: grid;
-    grid-template-columns: 1fr 200px 1fr;
-    align-items: center;
-    gap: 16px;
-}
-
-.history h2 {
-    grid-column: 1 / 4;
-    text-align: center;
-}
-
-.history img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    margin: 0;
-}
-
-.history p {
-    margin: 0;
-    padding: 8px;
-}
-
-/* Adventures Section Layout */
-.adventures {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 10px;
-}
-
-.adventures h2 {
-    grid-column: 1 / 6;
-    text-align: center;
-}
-
-.adventures figure {
-    margin: 0;
-    text-align: center;
-}
-
-.adventures figure img {
-    width: 100%;
-    height: 120px;
-    object-fit: cover;
-    margin: 0;
-}
-
-.adventures figcaption {
-    font-size: 0.9rem;
-    padding: 8px;
-    color: var(--primary-color);
-}
-
-/* CONTACT PAGE STYLES */
-
-/* Contact Information */
-.contact-info {
-    text-align: center;
-}
-
-.contact-info h1 {
-    font-size: 2rem;
-    margin-bottom: 16px;
-}
-
-.contact-info h2 {
-    margin-top: 24px;
-}
-
-.contact-info p {
-    margin: 10px;
-}
-
-/* Google Map */
-.map {
-    margin-top: 24px;
-}
-
-.map iframe {
-    width: 100%;
-    max-width: 600px;
-    height: 350px;
-    border: 1px solid var(--primary-color);
-}
-
-/* Employee Profiles */
-.employees {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    text-align: center;
-}
-
-.employees h2 {
-    grid-column: 1 / 4;
-}
-
-.employees figure {
-    margin: 0;
-    padding: 12px;
-    background-color: var(--secondary-color);
+    padding: 24px;
     border-radius: 8px;
-}
-
-.employees figure img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.employees figcaption {
-    color: var(--primary-color);
-    padding: 8px;
-}
-
-.employees figcaption p {
-    margin: 4px 0;
-}
-
-/* Contact Form */
-.contact-form {
     max-width: 650px;
     margin: 30px auto;
-    padding: 24px;
-    background-color: var(--secondary-color);
-    border-radius: 8px;
 }
 
-.contact-form h2 {
+.newsletter h2 {
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
-.contact-form form {
+.newsletter p {
+    margin: 12px 0;
+}
+
+.newsletter form {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
 }
 
-.contact-form form div {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.contact-form label,
-.contact-form legend {
+.newsletter label {
     color: var(--primary-color);
     font-weight: bold;
 }
 
-.contact-form input[type="text"],
-.contact-form input[type="email"],
-.contact-form textarea {
+.newsletter input {
     width: 100%;
     padding: 12px;
     border: 1px solid var(--primary-color);
@@ -305,122 +77,165 @@ section h2 {
     font-size: 1rem;
 }
 
-.contact-form textarea {
-    resize: vertical;
+.newsletter input:focus {
+    outline: 2px solid var(--accent1-color);
+    outline-offset: 2px;
 }
 
-.contact-form fieldset {
-    border: 1px solid var(--primary-color);
-    border-radius: 5px;
-    padding: 16px;
-}
-
-.contact-form fieldset label {
-    display: block;
-    margin: 10px 0;
-    font-weight: normal;
-}
-
-.contact-form input[type="radio"],
-.contact-form input[type="checkbox"] {
-    margin-right: 8px;
-    width: 16px;
-    height: 16px;
-    accent-color: var(--primary-color);
-}
-
-.contact-form button {
-    padding: 14px;
+.newsletter button {
+    padding: 12px;
     background-color: var(--primary-color);
     color: #fff;
     border: none;
     border-radius: 5px;
+    font-family: var(--body-font);
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
 }
 
-.contact-form button:hover {
+.newsletter button:hover {
     background-color: var(--accent1-color);
 }
 
-/* Footer Styling */
-footer {
-    display: flex;
-    justify-content: space-between;
+.newsletter button:focus-visible {
+    outline: 3px solid var(--accent2-color);
+    outline-offset: 3px;
+}
+
+/* Home Page Grid */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
     align-items: center;
-    padding: 16px;
-    border-top: 1px solid var(--primary-color);
+    margin: 30px 0;
 }
 
-footer p {
+.home-grid h2 {
+    grid-column: 1 / 3;
+    text-align: center;
+}
+
+.home-grid figure {
     margin: 0;
-    padding: 0;
+    padding: 12px;
+    background-color: var(--secondary-color);
+    text-align: center;
+    border-radius: 8px;
 }
 
-/* Social Media Links */
-.socialmedia {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.socialmedia img {
-    width: 32px;
-    height: 32px;
+.home-grid img {
     display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
 }
 
-/* Responsive Design */
+.home-grid figcaption {
+    padding: 12px;
+    color: var(--primary-color);
+}
+
+/* W06 TRIPS PAGE STYLES */
+
+/* Trips Grid */
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.trips-grid figure {
+    margin: 0;
+    padding: 12px;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+}
+
+.trips-grid img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.trips-grid h2 {
+    margin: 12px 0;
+    text-align: center;
+}
+
+.trips-grid p {
+    margin: 8px 0;
+}
+
+/* Trips Call to Action */
+.trips-cta {
+    text-align: center;
+    padding: 25px;
+    margin: 30px 0;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+}
+
+.trips-cta h2 {
+    margin-bottom: 12px;
+}
+
+.trips-cta a {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Trips Table */
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+.trips-table th,
+.trips-table td {
+    border: 1px solid var(--primary-color);
+    padding: 12px;
+    text-align: left;
+}
+
+.trips-table th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.trips-table tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+/* Responsive Home and Trips Layout */
 @media screen and (max-width: 700px) {
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-    }
 
-    header nav {
-        flex-wrap: wrap;
-        width: 100%;
-    }
-
-    .employees {
+    .home-grid,
+    .trips-grid {
         grid-template-columns: 1fr;
     }
 
-    .employees h2 {
+    .home-grid h2 {
         grid-column: 1;
     }
 
-    .employees figure img {
-        max-width: 250px;
+    .trips-table {
+        font-size: 0.85rem;
     }
 
-    .adventures {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .adventures h2 {
-        grid-column: 1 / 3;
-    }
-
-    .history {
-        grid-template-columns: 1fr;
-    }
-
-    .history h2 {
-        grid-column: 1;
-    }
-
-    footer {
-        flex-direction: column;
-        gap: 12px;
-        text-align: center;
+    .trips-table th,
+    .trips-table td {
+        padding: 7px;
     }
 }
